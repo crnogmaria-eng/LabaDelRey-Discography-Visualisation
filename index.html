@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lana Del Rey Discography</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="collage">
+    <img src="assets/lana1.jpg" class="photo p1">
+    <img src="assets/lana2.jpg" class="photo p2">
+    <img src="assets/lana3.jpg" class="photo p3">
+    <img src="assets/lana4.jpg" class="photo p4">
+    <img src="assets/lana5.jpg" class="photo p5">
+    <img src="assets/lana6.jpg" class="photo p6">
+    <img src="assets/lana7.jpg" class="photo p7">
+    <img src="assets/lana8.jpg" class="photo p8">
+    <img src="assets/lana9.jpg" class="photo p9">
+    <img src="assets/lana10.jpg" class="photo p10">
+    <img src="assets/lana11.jpg" class="photo p11">
+  </div>
+
+  <main class="container">
+    <header class="hero">
+      <h1>LANA DEL REY</h1>
+      <span class="subtitle">discography</span>
+      <div class="divider"></div>
+      <p>Exploring lyrics, themes & popularity across the years</p>
+    </header>
+
+    <section class="controls">
+      <div class="control-group">
+        <label>Filter by album</label>
+        <select id="album-select">
+          <option value="all">All albums</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label>Sort by</label>
+        <select id="sort-select">
+          <option value="views">Page views</option>
+          <option value="year">Year</option>
+          <option value="words">Lyrics word count</option>
+        </select>
+      </div>
+    </section>
+
+    <div class="dashboard-grid">
+      <section class="chart-card">
+        <h2>1. Song Popularity</h2>
+        <p>Most viewed songs on Genius.</p>
+        <svg id="bar-chart" width="1000" height="520"></svg>
+      </section>
+
+      <section class="chart-card">
+        <h2>2. Timeline</h2>
+
+        <div class="timeline-header">
+          <p>Songs through the years based on release date.</p>
+
+          <div class="timeline-controls">
+            <button id="play-btn">▶ Play</button>
+            <button id="stop-btn">Stop ■</button>
+            <div id="year-label">Year: -</div>
+          </div>
+        </div>
+
+        <svg id="timeline-chart" width="1000" height="320"></svg>
+      </section>
+
+      <section class="chart-card">
+        <h2>3. Album Distribution</h2>
+        <p>Click an album slice to filter the dashboard.</p>
+        <svg id="album-chart" width="1000" height="520"></svg>
+      </section>
+
+      <section class="chart-card">
+        <h2>4. Lyrics Word Cloud</h2>
+        <p>Most common words in the selected songs’ lyrics.</p>
+        <svg id="lyrics-chart" width="1000" height="680"></svg>
+      </section>
+    </div>
+
+    <footer class="quote-footer">
+      <p>“When you talk, it’s like a movie and you’re making me crazy.”</p>
+      <span>— Lana Del Rey</span>
+    </footer>
+  </main>
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
